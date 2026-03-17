@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Greening the World | Environmental Protection</title>
+
+<meta name="description" content="Greening the World promotes tree planting, environmental awareness, and sustainable living to protect the planet.">
+
+<style>
+
+body{
+font-family: Arial;
+margin:0;
+background:#f4f4f4;
+}
+
+header{
+background:green;
+color:white;
+padding:30px;
+text-align:center;
+}
+
+nav{
+background:#333;
+text-align:center;
+padding:12px;
+}
+
+nav a{
+color:white;
+margin:15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav a:hover{
+color:lightgreen;
+}
+
+section{
+background:white;
+padding:40px;
+margin:20px;
+border-radius:8px;
+}
+
+h2{
+color:green;
+}
+
+button{
+background:green;
+color:white;
+border:none;
+padding:10px 15px;
+cursor:pointer;
+border-radius:4px;
+}
+
+button:hover{
+background:darkgreen;
+}
+
+footer{
+background:#333;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+input, textarea{
+width:80%;
+padding:10px;
+margin:5px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Greening the World 🌍</h1>
+
+<p>Protecting Our Planet for Future Generations</p>
+
+</header>
+
+<nav>
+
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#projects">Projects</a>
+<a href="#tips">Eco Tips</a>
+<a href="#contact">Contact</a>
+
+</nav>
+
+<section id="home">
+
+<h2>Welcome</h2>
+
+<p>
+
+Greening the World is a global initiative dedicated to protecting the environment and promoting sustainable living. Climate change, deforestation, pollution, and loss of biodiversity are major global challenges today.
+
+Through awareness, education, and community action we can restore nature and create a healthier planet for future generations.
+
+Every person can contribute by planting trees, reducing plastic waste, conserving energy, and protecting natural resources.
+
+Together we can build a greener and cleaner world.
+
+</p>
+
+<button onclick="generateTip()">Get an Eco Tip</button>
+
+<p id="tip"></p>
+
+</section>
+
+<section id="about">
+
+<h2>About Greening the World</h2>
+
+<p>
+
+Greening the World encourages individuals, communities, schools, and organizations to participate in environmental protection and sustainable development.
+
+Our mission is to raise awareness about environmental issues and inspire actions that restore the balance between human activities and nature.
+
+</p>
+
+<h3>Our Goals</h3>
+
+<ul>
+
+<li>Promote environmental education and awareness</li>
+
+<li>Encourage tree planting and forest restoration</li>
+
+<li>Reduce plastic waste and pollution</li>
+
+<li>Promote renewable energy and sustainability</li>
+
+<li>Support community environmental initiatives</li>
+
+</ul>
+
+</section>
+
+<section id="projects">
+
+<h2>Environmental Projects</h2>
+
+<h3>Tree Planting Programs</h3>
+
+<p>
+Trees absorb carbon dioxide and improve air quality while supporting wildlife and ecosystems. Our tree planting initiatives encourage communities to plant trees in both urban and rural areas.
+</p>
+
+<h3>Recycling Programs</h3>
+
+<p>
+Recycling reduces pollution and helps conserve natural resources. Communities are encouraged to separate recyclable materials such as plastic, paper, and metal.
+</p>
+
+<h3>Climate Change Awareness</h3>
+
+<p>
+Education and awareness programs help communities understand climate change and learn sustainable practices that protect the planet.
+</p>
+
+</section>
+
+<section id="tips">
+
+<h2>Eco Friendly Tips</h2>
+
+<ul>
+
+<li>Plant at least one tree every year</li>
+
+<li>Use reusable shopping bags</li>
+
+<li>Turn off lights when not needed</li>
+
+<li>Reduce plastic usage</li>
+
+<li>Save water whenever possible</li>
+
+<li>Recycle paper, plastic, and glass</li>
+
+</ul>
+
+</section>
+
+<section id="contact">
+
+<h2>Contact Us</h2>
+
+<p>
+
+If you would like to support environmental sustainability, volunteer in tree planting programs, or collaborate with us, please contact us.
+
+</p>
+
+<p><strong>Email:</strong>
+
+<a href="mailto:m02821273@gmail.com">m02821273@gmail.com</a>
+
+</p>
+
+<p><strong>Phone:</strong>
+
+<a href="tel:+254110062614">+254 110 062 614</a>
+
+</p>
+
+<h3>Send us a Message</h3>
+
+<form>
+
+<input type="text" placeholder="Your Name" required><br>
+
+<input type="email" placeholder="Your Email" required><br>
+
+<textarea rows="5" placeholder="Your Message"></textarea><br>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+</section>
+
+<footer>
+
+<p>© 2026 Greening the World | Environmental Sustainability Initiative</p>
+
+</footer>
+
+<script>
+
+function generateTip(){
+
+const tips = [
+
+"Plant a tree this year.",
+
+"Reduce plastic use in daily life.",
+
+"Turn off lights when not needed.",
+
+"Use public transport or walk when possible.",
+
+"Recycle paper and plastic materials.",
+
+"Save water and protect natural resources."
+
+];
+
+const random = Math.floor(Math.random()*tips.length);
+
+document.getElementById("tip").innerHTML = tips[random];
+
+}
+
+</script>
+
+</body>
+
+</html>
